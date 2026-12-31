@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELLE Style Awards, Kinmen Yung</title>
+<meta name="description" content="Highlights film of the night with Rise Media. I filmed it on three cameras, with an editor on site.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ELLE Style Awards, Kinmen Yung">
+<meta property="og:description" content="Highlights film of the night with Rise Media. I filmed it on three cameras, with an editor on site.">
+<meta property="og:image" content="https://yung-kinmen.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23e8402c' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fff' d='M8 5h5v9l6-9h6l-7 10 8 12h-6l-7-11v11H8z'/%3E%3C/svg%3E">
+<!-- Built by make-site.py. Edit that, not this. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&amp;family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="bar"><a class="home" href="../index.html">Kinmen Yung</a><nav aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../cv.html">CV</a><a href="#contact">Contact</a></nav></div>
+<main class="case">
+  <h1>ELLE Style Awards</h1>
+  <p class="lead">Highlights film of the night with Rise Media. I filmed it on three cameras, with an editor on site.</p>
+  <button class="film play" data-yt="LP3kYx_JMt0" data-r="9/16" aria-label="Play the ELLE Style Awards film"><span class="three"><img src="../img/elle-style-awards-1.jpg" width="604" height="1080" alt="Still from ELLE Style Awards" loading="lazy"><img src="../img/elle-style-awards-2.jpg" width="604" height="1080" alt="Still from ELLE Style Awards" loading="lazy"><img src="../img/elle-style-awards-3.jpg" width="604" height="1080" alt="Still from ELLE Style Awards" loading="lazy"></span><span class="go">Play film</span></button><p class="yt"><a href="https://youtu.be/LP3kYx_JMt0">Watch on YouTube</a></p>
+  <dl><div><dt>What</dt><dd>Live event</dd></div><div><dt>When</dt><dd>2026</dd></div><div><dt>My role</dt><dd>Video lead, camera</dd></div><div><dt>Crew</dt><dd>Two</dd></div></dl>
+  <div class="text">
+    <div><h2>The job</h2><p>ELLE wanted a highlights film of their Style Awards. The awards are for people in fashion, film, music and TV.</p></div><div><h2>What I did</h2><p>I was the video lead and I filmed it. I ran two cameras on the stage, one tight and one wide, and got the B-roll too. We had an on-site editor helping with the footage.</p></div><div><h2>How it worked</h2><p>The speeches were on at the same time as everything else, so I was trying to be in two places at once. I&#x27;ve shot a lot of events, so I have an idea of what clients want and what to go for. It also helped that it was a small venue.</p></div>
+  </div>
+  <div class="stills"><img src="../img/elle-style-awards-4.jpg" width="604" height="1080" alt="Still from ELLE Style Awards" loading="lazy" style="--r:0.559"><img src="../img/elle-style-awards-5.jpg" width="604" height="1080" alt="Still from ELLE Style Awards" loading="lazy" style="--r:0.559"><img src="../img/elle-style-awards-6.jpg" width="604" height="1080" alt="Still from ELLE Style Awards" loading="lazy" style="--r:0.559"><img src="../img/elle-style-awards-7.jpg" width="604" height="1080" alt="Still from ELLE Style Awards" loading="lazy" style="--r:0.559"></div>
+  
+  <p class="credits">Client: ELLE (Hearst). Made with Rise Media. Shot on FX6 and A7S III.</p>
+  <a class="next" href="fit-night-out.html"><span>Next job</span><b>Fit Night Out</b></a>
+</main>
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <p>For a producing job, or freelance camera, editing and grading, email me.</p>
+  <p class="mail"><a href="mailto:kinmenyung246@gmail.com">kinmenyung246@gmail.com</a></p>
+  <p class="links"><a href="https://www.linkedin.com/in/kinmen-yung/">LinkedIn</a><a href="https://www.instagram.com/kinmen_yung/">Instagram</a></p>
+</section>
+<script>
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('.play');
+  if (!b) return;
+  const f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.dataset.yt) + '?autoplay=1&rel=0';
+  f.title = b.getAttribute('aria-label').replace('Play the ', '');
+  f.allow = 'autoplay; fullscreen; encrypted-media';
+  f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  f.className = 'film';
+  f.style.aspectRatio = b.dataset.r;
+  if (b.dataset.r === '9/16') f.classList.add('tall');
+  b.replaceWith(f);
+  f.focus();
+});
+</script>
+</body>
+</html>

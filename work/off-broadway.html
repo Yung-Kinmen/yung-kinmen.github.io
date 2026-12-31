@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Off-Broadway, Kinmen Yung</title>
+<meta name="description" content="Fashion film made alongside Rachel Louise Brown&#x27;s shoot for Schön! Magazine. I shot, edited and graded it.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Off-Broadway, Kinmen Yung">
+<meta property="og:description" content="Fashion film made alongside Rachel Louise Brown&#x27;s shoot for Schön! Magazine. I shot, edited and graded it.">
+<meta property="og:image" content="https://yung-kinmen.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23e8402c' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fff' d='M8 5h5v9l6-9h6l-7 10 8 12h-6l-7-11v11H8z'/%3E%3C/svg%3E">
+<!-- Built by make-site.py. Edit that, not this. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&amp;family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="bar"><a class="home" href="../index.html">Kinmen Yung</a><nav aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../cv.html">CV</a><a href="#contact">Contact</a></nav></div>
+<main class="case">
+  <h1>Off-Broadway</h1>
+  <p class="lead">Fashion film made alongside Rachel Louise Brown&#x27;s shoot for Schön! Magazine. I shot, edited and graded it.</p>
+  <button class="film play" data-yt="e3cfeHf9lZQ" data-r="4/3" aria-label="Play the Off-Broadway film"><img src="../img/off-broadway-1.jpg" width="1800" height="1350" alt="Still from Off-Broadway" loading="lazy" style="object-position:50% 88%"><span class="go">Play film</span></button><p class="yt"><a href="https://youtu.be/e3cfeHf9lZQ">Watch on YouTube</a></p>
+  <dl><div><dt>What</dt><dd>Fashion film</dd></div><div><dt>When</dt><dd>2026</dd></div><div><dt>My role</dt><dd>Camera, edit, grade</dd></div><div><dt>Crew</dt><dd>Part of a full crew</dd></div></dl>
+  <div class="text">
+    <div><h2>The job</h2><p>A passion project by photographer Rachel Louise Brown, styled by Rosie Arkell-Palmer for Schön! Magazine. I made the film to go with Rachel&#x27;s stills. The reference was David Lynch, so quite surreal and dreamlike.</p></div><div><h2>What I did</h2><p>I shot it, edited it and graded it. I was booked through Rise Media.</p></div><div><h2>How it worked</h2><p>Rachel wanted to look at escapism, and how you can become a different character through what you wear. So we treated it like a theatre show, with the nerves of dress rehearsals and performers getting ready.</p><p>We only had the theatre for a set time and the stills came first, so I filmed around Rachel while the models went between make-up and the next look.</p></div><div><h2>The result</h2><p>The film was shown at a pop-up exhibition. Rachel&#x27;s stills ran in Schön! Magazine.</p></div>
+  </div>
+  <div class="stills"><img src="../img/off-broadway-2.jpg" width="1800" height="1350" alt="Still from Off-Broadway" loading="lazy" style="--r:1.333"><img src="../img/off-broadway-3.jpg" width="1800" height="1350" alt="Still from Off-Broadway" loading="lazy" style="--r:1.333"><img src="../img/off-broadway-4.jpg" width="1800" height="1350" alt="Still from Off-Broadway" loading="lazy" style="--r:1.333"><img src="../img/off-broadway-5.jpg" width="1800" height="1350" alt="Still from Off-Broadway" loading="lazy" style="--r:1.333"><img src="../img/off-broadway-6.jpg" width="1800" height="1350" alt="Still from Off-Broadway" loading="lazy" style="--r:1.333"></div>
+  
+  <p class="credits">Photography: Rachel Louise Brown. Styling: Rosie Arkell-Palmer. Schön! Magazine. Made with Rise Media.</p>
+  <a class="next" href="chanel.html"><span>Next job</span><b>Chanel</b></a>
+</main>
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <p>For a producing job, or freelance camera, editing and grading, email me.</p>
+  <p class="mail"><a href="mailto:kinmenyung246@gmail.com">kinmenyung246@gmail.com</a></p>
+  <p class="links"><a href="https://www.linkedin.com/in/kinmen-yung/">LinkedIn</a><a href="https://www.instagram.com/kinmen_yung/">Instagram</a></p>
+</section>
+<script>
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('.play');
+  if (!b) return;
+  const f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.dataset.yt) + '?autoplay=1&rel=0';
+  f.title = b.getAttribute('aria-label').replace('Play the ', '');
+  f.allow = 'autoplay; fullscreen; encrypted-media';
+  f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  f.className = 'film';
+  f.style.aspectRatio = b.dataset.r;
+  if (b.dataset.r === '9/16') f.classList.add('tall');
+  b.replaceWith(f);
+  f.focus();
+});
+</script>
+</body>
+</html>

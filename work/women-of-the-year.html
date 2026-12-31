@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Women of the Year, Kinmen Yung</title>
+<meta name="description" content="Awards night for Harper&#x27;s Bazaar. I led the shoot and filmed.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Women of the Year, Kinmen Yung">
+<meta property="og:description" content="Awards night for Harper&#x27;s Bazaar. I led the shoot and filmed.">
+<meta property="og:image" content="https://yung-kinmen.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23e8402c' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fff' d='M8 5h5v9l6-9h6l-7 10 8 12h-6l-7-11v11H8z'/%3E%3C/svg%3E">
+<!-- Built by make-site.py. Edit that, not this. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&amp;family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="bar"><a class="home" href="../index.html">Kinmen Yung</a><nav aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../cv.html">CV</a><a href="#contact">Contact</a></nav></div>
+<main class="case">
+  <h1>Women of the Year</h1>
+  <p class="lead">Awards night for Harper&#x27;s Bazaar. I led the shoot and filmed.</p>
+  <button class="film play" data-yt="TpyicyHXJY0" data-r="16/9" aria-label="Play the Women of the Year film"><img src="../img/women-of-the-year-1.jpg" width="1800" height="1013" alt="Still from Women of the Year" loading="lazy" style="object-position:50% 50%"><span class="go">Play film</span></button><p class="yt"><a href="https://youtu.be/TpyicyHXJY0">Watch on YouTube</a></p>
+  <dl><div><dt>What</dt><dd>Awards night</dd></div><div><dt>When</dt><dd>November 2024</dd></div><div><dt>My role</dt><dd>Video lead, camera</dd></div><div><dt>Crew</dt><dd>Seven</dd></div></dl>
+  <div class="text">
+    <div><h2>The job</h2><p>The Harper&#x27;s Bazaar Women of the Year Awards were at Claridge&#x27;s in November 2024. It&#x27;s quite a big operation. Loads of people arrive in about an hour, so there are photos outside by the cars, photos on the step and repeat inside, and people mingling.</p></div><div><h2>What I did</h2><p>I led the shoot and filmed as well. I went between everyone to make sure it was all going well.</p></div><div><h2>How it worked</h2><p>We had one camera outside next to the paparazzi, one inside on the step and repeat, and two getting B-roll of people mingling. Two on-site editors did the selects.</p><p>Rise Media has filmed it for eight years, so we know how the night goes.</p></div>
+  </div>
+  <div class="stills"><img src="../img/women-of-the-year-2.jpg" width="1800" height="1013" alt="Still from Women of the Year" loading="lazy" style="--r:1.777"><img src="../img/women-of-the-year-3.jpg" width="1800" height="1013" alt="Still from Women of the Year" loading="lazy" style="--r:1.777"><img src="../img/women-of-the-year-4.jpg" width="1800" height="1013" alt="Still from Women of the Year" loading="lazy" style="--r:1.777"><img src="../img/women-of-the-year-5.jpg" width="1800" height="1013" alt="Still from Women of the Year" loading="lazy" style="--r:1.777"></div>
+  
+  <p class="credits">Client: Harper&#x27;s Bazaar (Hearst). Made with Rise Media.</p>
+  <a class="next" href="blue-horizons.html"><span>Next job</span><b>Blue Horizons</b></a>
+</main>
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <p>For a producing job, or freelance camera, editing and grading, email me.</p>
+  <p class="mail"><a href="mailto:kinmenyung246@gmail.com">kinmenyung246@gmail.com</a></p>
+  <p class="links"><a href="https://www.linkedin.com/in/kinmen-yung/">LinkedIn</a><a href="https://www.instagram.com/kinmen_yung/">Instagram</a></p>
+</section>
+<script>
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('.play');
+  if (!b) return;
+  const f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.dataset.yt) + '?autoplay=1&rel=0';
+  f.title = b.getAttribute('aria-label').replace('Play the ', '');
+  f.allow = 'autoplay; fullscreen; encrypted-media';
+  f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  f.className = 'film';
+  f.style.aspectRatio = b.dataset.r;
+  if (b.dataset.r === '9/16') f.classList.add('tall');
+  b.replaceWith(f);
+  f.focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pandora, Kinmen Yung</title>
+<meta name="description" content="Fashion Week event. I filmed most of the B-roll.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pandora, Kinmen Yung">
+<meta property="og:description" content="Fashion Week event. I filmed most of the B-roll.">
+<meta property="og:image" content="https://yung-kinmen.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23e8402c' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fff' d='M8 5h5v9l6-9h6l-7 10 8 12h-6l-7-11v11H8z'/%3E%3C/svg%3E">
+<!-- Built by make-site.py. Edit that, not this. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&amp;family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="bar"><a class="home" href="../index.html">Kinmen Yung</a><nav aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../cv.html">CV</a><a href="#contact">Contact</a></nav></div>
+<main class="case">
+  <h1>Pandora</h1>
+  <p class="lead">Fashion Week event. I filmed most of the B-roll.</p>
+  <div class="film"><span class="three"><img src="../img/pandora-1.jpg" width="604" height="1080" alt="Still from Pandora" loading="lazy"><img src="../img/pandora-2.jpg" width="604" height="1080" alt="Still from Pandora" loading="lazy"><img src="../img/pandora-3.jpg" width="604" height="1080" alt="Still from Pandora" loading="lazy"></span></div>
+  <dl><div><dt>What</dt><dd>Fashion Week event</dd></div><div><dt>When</dt><dd>September 2025</dd></div><div><dt>My role</dt><dd>Camera</dd></div></dl>
+  <div class="text">
+    <div><h2>The job</h2><p>Pandora had an event in a church during London Fashion Week, with a live performance. Their events team made the place look amazing, with drapes, staging and lighting.</p></div><div><h2>What I did</h2><p>I was a camera operator, and filmed most of the B-roll.</p></div><div><h2>How it worked</h2><p>I was looking for people having fun, close-ups of the jewellery, and the ambassadors wearing it. I also tried to show the event as a whole, because they&#x27;d put so much work into it.</p></div>
+  </div>
+  <div class="stills"><img src="../img/pandora-4.jpg" width="604" height="1080" alt="Still from Pandora" loading="lazy" style="--r:0.559"><img src="../img/pandora-5.jpg" width="604" height="1080" alt="Still from Pandora" loading="lazy" style="--r:0.559"><img src="../img/pandora-6.jpg" width="604" height="1080" alt="Still from Pandora" loading="lazy" style="--r:0.559"><img src="../img/pandora-7.jpg" width="604" height="1080" alt="Still from Pandora" loading="lazy" style="--r:0.559"><img src="../img/pandora-8.jpg" width="604" height="1080" alt="Still from Pandora" loading="lazy" style="--r:0.559"></div>
+  
+  <p class="credits">Client: Pandora. Made with Rise Media.</p>
+  <a class="next" href="off-broadway.html"><span>Next job</span><b>Off-Broadway</b></a>
+</main>
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <p>For a producing job, or freelance camera, editing and grading, email me.</p>
+  <p class="mail"><a href="mailto:kinmenyung246@gmail.com">kinmenyung246@gmail.com</a></p>
+  <p class="links"><a href="https://www.linkedin.com/in/kinmen-yung/">LinkedIn</a><a href="https://www.instagram.com/kinmen_yung/">Instagram</a></p>
+</section>
+<script>
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('.play');
+  if (!b) return;
+  const f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.dataset.yt) + '?autoplay=1&rel=0';
+  f.title = b.getAttribute('aria-label').replace('Play the ', '');
+  f.allow = 'autoplay; fullscreen; encrypted-media';
+  f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  f.className = 'film';
+  f.style.aspectRatio = b.dataset.r;
+  if (b.dataset.r === '9/16') f.classList.add('tall');
+  b.replaceWith(f);
+  f.focus();
+});
+</script>
+</body>
+</html>
